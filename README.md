@@ -22,6 +22,11 @@ Base URL: https://github.com/johnnytech-dev/Com211-OOP-EXAM-2026
 | 5(c) Refactored checkPromo (3 bugs explained) | [CheckPromo.java](https://github.com/johnnytech-dev/Com211-OOP-EXAM-2026/blob/main/CheckPromo.java) | [Q5c_CheckPromo_output.txt](https://github.com/johnnytech-dev/Com211-OOP-EXAM-2026/blob/main/outputs/Q5c_CheckPromo_output.txt) |
 | 5(d) SmartKioskCheckout | [SmartKioskCheckout.java](https://github.com/johnnytech-dev/Com211-OOP-EXAM-2026/blob/main/SmartKioskCheckout.java) | [Q5d_SmartKioskCheckout_output.txt](https://github.com/johnnytech-dev/Com211-OOP-EXAM-2026/blob/main/outputs/Q5d_SmartKioskCheckout_output.txt) |
 
+## AI assistance disclosure
+
+The source code, comments and captured outputs in this repository were produced with the help of
+Claude (Anthropic's AI assistant), as shown by the `Co-Authored-By` lines in the commit history.
+
 ## How to compile and run
 
 Requires JDK 8 or later.
