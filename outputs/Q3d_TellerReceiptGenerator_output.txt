@@ -1,0 +1,17 @@
+Inputs: Sarah Nakato | Router | 12500.50 | 4
+
+Enter customer full name : Enter item description   : Enter unit price (UGX)   : Enter quantity           : 
+==============================================
+	   KAMPALA FINTECH TELLER RECEIPT
+==============================================
+Customer	: Sarah Nakato
+Item		: Router
+Unit Price	: UGX       12,500.50
+Quantity	:                   4
+----------------------------------------------
+Subtotal	: UGX       50,002.00
+VAT (18%)	: UGX        9,000.36
+----------------------------------------------
+GRAND TOTAL	: UGX       59,002.36
+==============================================
+	Thank you for banking with us!

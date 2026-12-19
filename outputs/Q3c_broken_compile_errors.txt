@@ -1,0 +1,8 @@
+$ javac tellerapp.java   (original broken program)
+tellerapp.java:2: error: class TellerApp is public, should be declared in a file named TellerApp.java
+public class TellerApp {
+       ^
+tellerapp.java:5: error: cannot assign a value to final variable VAT_RATE
+VAT_RATE = 0.20;
+^
+2 errors

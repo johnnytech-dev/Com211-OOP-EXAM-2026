@@ -1,0 +1,14 @@
+$ java CheckPromo
+Test 1: checkPromo(85, "GOLD", 7500.0)
+Distinction
+VIP Discount Unlocked
+
+Test 2: checkPromo(65, "GOLD", 3000.0)
+Pass
+
+Test 3: checkPromo(40, "SILVER", 9000.0)
+Fail
+
+Test 4: checkPromo(50, "GOLD", 5000.0)
+Pass
+VIP Discount Unlocked

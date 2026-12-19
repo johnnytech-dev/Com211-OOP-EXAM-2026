@@ -1,0 +1,2 @@
+$ java TellerApp   (corrected program)
+Configured VAT: 0.18
