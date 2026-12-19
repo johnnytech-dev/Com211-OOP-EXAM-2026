@@ -1,23 +1,3 @@
-// Qn.5(c) - Refactored kiosk validation method
-//
-// Bugs in the original checkPromo():
-//
-// 1. Logical bug - wrong order in the if...else if ladder.
-//    "score >= 50" is tested first, so any score of 80 or more is caught there and prints
-//    "Pass"; the "score >= 80" branch can never run (unreachable "Distinction").
-//    Fix: test the stricter condition (>= 80) first, then >= 50.
-//
-// 2. Logical bug - comparing Strings with ==.
-//    "tier == "GOLD"" compares object references, not text. A tier read from input or
-//    built at runtime ("GOLD" from Scanner, substring, etc.) is a different object, so the
-//    test is false even when the text is GOLD.
-//    Fix: use "GOLD".equals(tier) (also safe when tier is null).
-//
-// 3. Syntax bug - assignment (=) used instead of a comparison.
-//    "balance = 5000" assigns 5000 to balance and yields a double, and && cannot be applied
-//    to boolean and double, so the code does not compile.
-//    Fix: use a relational operator: balance >= 5000.
-
 public class CheckPromo {
 
     public static void checkPromo(int score, String tier, double balance) {
@@ -34,9 +14,7 @@ public class CheckPromo {
         }
     }
 
-    // Test runs
     public static void main(String[] args) {
-        // Builds "GOLD" at runtime, like a value read from a USSD menu
         String goldFromInput = new String("GOLD");
 
         System.out.println("Test 1: checkPromo(85, \"GOLD\", 7500.0)");

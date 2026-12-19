@@ -1,18 +1,13 @@
-// Qn.5(d) - Smart canteen / mobile-money kiosk checkout
-// switch-case package menu, nested if for the student discount,
-// and if...else for the wallet deduction.
-
 import java.util.Scanner;
 
 public class SmartKioskCheckout {
 
-    private static final double STUDENT_DISCOUNT_RATE = 0.12;   // 12%
-    private static final double DISCOUNT_THRESHOLD    = 10000;  // UGX
+    private static final double STUDENT_DISCOUNT_RATE = 0.12;
+    private static final double DISCOUNT_THRESHOLD    = 10000;
 
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // i. Menu and package selection with switch-case
         System.out.println("=========================================");
         System.out.println("     SMART KIOSK - SELECT A PACKAGE");
         System.out.println("=========================================");
@@ -41,19 +36,17 @@ public class SmartKioskCheckout {
             default:
                 System.out.println("Invalid choice. Exiting kiosk...");
                 input.close();
-                return;   // exit the program
+                return;
         }
 
         System.out.printf("Selected: %s at UGX %,.2f%n", packageName, price);
 
-        // ii. Student verification status and wallet balance
         System.out.print("Are you a verified student? (true/false): ");
         boolean isVerifiedStudent = input.nextBoolean();
 
         System.out.print("Enter wallet balance (UGX): ");
         double walletBalance = input.nextDouble();
 
-        // iii. Nested if: 12% discount only for a verified student AND price >= UGX 10,000
         double discount = 0.0;
         if (isVerifiedStudent) {
             if (price >= DISCOUNT_THRESHOLD) {
@@ -75,7 +68,6 @@ public class SmartKioskCheckout {
         System.out.printf("Wallet balance  : UGX %,12.2f%n", walletBalance);
         System.out.println("-----------------------------------------");
 
-        // iv. if...else: deduct from wallet or warn about insufficient funds
         if (walletBalance >= payable) {
             walletBalance = walletBalance - payable;
             System.out.println("Payment successful! " + packageName + " activated.");
