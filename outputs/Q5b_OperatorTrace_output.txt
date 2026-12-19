@@ -1,0 +1,2 @@
+$ java OperatorTrace
+13 | 4 | 6 | 6 | 14 | HOLD

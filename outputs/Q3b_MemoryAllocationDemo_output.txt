@@ -1,0 +1,8 @@
+$ java MemoryAllocationDemo
+Item       : Router
+Quantity   : 4
+Unit Price : UGX 12,500.50
+Taxable    : true
+Subtotal   : UGX 50,002.00
+VAT (18%)  : UGX 9,000.36
+Total Cost : UGX 59,002.36
